@@ -1,0 +1,45 @@
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json
+npm-shrinkwrap.json
+yarn.lock
+pnpm-lock.yaml
+.DS_Store
+.env*
+
+# React / frontend build
+build/
+public/build/
+**/build/
+**/dist/
+
+# Java / Maven
+**/target/
+**/out/
+*.class
+*.jar
+*.war
+*.ear
+*.log
+
+# IDEs and editors
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+*.tmp
+*.cache
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+
+# OS files
+Thumbs.db
+*.DS_Store

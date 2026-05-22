@@ -1,0 +1,89 @@
+/* Pharmacy app - Moving Medicine style + Light Blue palette */
+
+/* Buttons */
+.btn-primary {
+  @apply inline-flex items-center justify-center rounded-xl bg-gradient-to-r from-[#00c6e6] to-[#00a8cc] px-6 py-3 text-sm font-semibold text-white shadow-lg shadow-[#00c6e6]/30 transition-all duration-300 hover:shadow-xl hover:shadow-[#00c6e6]/40 hover:-translate-y-0.5 focus:outline-none focus:ring-2 focus:ring-[#00c6e6] focus:ring-offset-2;
+}
+.btn-secondary {
+  @apply inline-flex items-center justify-center rounded-xl border-2 border-[#00c6e6] bg-transparent px-6 py-3 text-sm font-semibold text-[#00c6e6] transition-all duration-300 hover:bg-[#00c6e6]/10 hover:shadow-md focus:outline-none;
+}
+
+/* Cards */
+.glass-panel {
+  @apply rounded-2xl border border-white/20 bg-white/80 backdrop-blur-xl shadow-xl shadow-gray-200/50;
+}
+
+/* Custom shadows */
+.shadow-soft {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04), 0 1px 2px rgba(0, 0, 0, 0.02);
+}
+.shadow-elevated {
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08), 0 2px 4px rgba(0, 0, 0, 0.04);
+}
+.shadow-floating {
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.12), 0 4px 8px rgba(0, 0, 0, 0.06);
+}
+
+/* Hide scrollbar but keep scroll functionality */
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+/* Home page animations */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+@keyframes gradientShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+.animate-fade-in-up {
+  animation: fadeInUp 0.8s ease-out forwards;
+}
+.animate-fade-in {
+  animation: fadeIn 0.6s ease-out forwards;
+}
+.animate-float {
+  animation: float 4s ease-in-out infinite;
+}
+.animate-gradient {
+  background-size: 200% 200%;
+  animation: gradientShift 3s ease infinite;
+}
+.home-hero-delay-1 { animation-delay: 0.1s; opacity: 0; }
+.home-hero-delay-2 { animation-delay: 0.25s; opacity: 0; }
+.home-hero-delay-3 { animation-delay: 0.4s; opacity: 0; }
+.card-hover-lift {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.card-hover-lift:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+}
+.banner-hover-scale {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.banner-hover-scale:hover {
+  transform: scale(1.03);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.15);
+}

@@ -1,0 +1,9 @@
+{
+  "name": "medicare",
+  "private": true,
+  "scripts": {
+    "dev": "npm run dev --prefix pharmacy-frontend",
+    "start": "npm start --prefix pharmacy-frontend",
+    "build": "npm run build --prefix pharmacy-frontend"
+  }
+}
